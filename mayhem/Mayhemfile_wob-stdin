@@ -1,0 +1,8 @@
+project: savantenvs/wob
+target: wob-stdin
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wob-stdin/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/wob-stdin @@
+    timeout: 5

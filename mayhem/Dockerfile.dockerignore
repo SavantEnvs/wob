@@ -1,0 +1,9 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git (the grader uses the
+# history); only local build trees and editor cruft are left out.
+build*/
+*.o
+*.a
+*.so
+.DS_Store
+*.swp
+*~

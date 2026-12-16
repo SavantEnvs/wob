@@ -1,0 +1,8 @@
+project: savantenvs/wob
+target: wob-config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wob-config/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/wob-config @@
+    timeout: 5
